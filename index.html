@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>陳品儒・紫微斗數命盤｜夜觀星垣</title>
+  <meta name="description" content="紫微斗數互動命盤：本命十二宮、大限、流年運勢與星曜解說" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230a0d18'/%3E%3Ctext x='16' y='23' font-size='18' text-anchor='middle' fill='%23d4af37'%3E%E7%B4%AB%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/lxgw-wenkai-tc-webfont@1.7.0/style.css" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <canvas id="starfield"></canvas>
+
+  <div class="frame">
+    <header class="site">
+      <div class="seal">紫微斗數</div>
+      <div class="title-block">
+        <h1>夜觀星垣・陳品儒命盤</h1>
+        <div class="sub">坤造｜農曆丙子年五月十二日 辰時（國曆 1996.6.27 07:20）｜木三局</div>
+      </div>
+      <div class="mode-bar">
+        <div class="mode-tabs" role="tablist">
+          <button data-mode="origin" class="active">本命盤</button>
+          <button data-mode="decadal">大　限</button>
+          <button data-mode="yearly">流　年</button>
+        </div>
+      </div>
+    </header>
+
+    <div class="controls">
+      <div class="year-control" id="yearControl">
+        <button class="yr-btn" id="yearPrev" aria-label="前一年">◀</button>
+        <span class="yr-label" id="yearLabel"></span>
+        <input type="range" id="yearRange" min="1996" max="2055" step="1" aria-label="選擇流年" />
+        <button class="yr-btn" id="yearNext" aria-label="後一年">▶</button>
+      </div>
+      <div class="decade-control" id="decadeControl"></div>
+    </div>
+
+    <main class="layout">
+      <section class="chart" id="chart" aria-label="紫微斗數十二宮命盤"></section>
+      <aside class="panel" id="panel" aria-live="polite"></aside>
+    </main>
+
+    <footer class="site">
+      夜觀星垣・紫微斗數互動命盤｜排盤核心：iztro｜內容僅供參考與自我探索之用
+    </footer>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/text.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
